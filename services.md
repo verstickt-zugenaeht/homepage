@@ -1,12 +1,15 @@
 ---
-title: Services
+title: Leistungen
 layout: services
-description: Services
+description: Individuelle Bestickung von Textilien, zum Beispiel mit Firmenlogos.
 intro_image: "images/illustrations/reading.svg"
 intro_image_absolute: true
 intro_image_hide_on_mobile: true
 ---
 
-# Services that grow with your business
+# Individuelle Bestickung
 
-Aliquam erat volutpat. Morbi nisl tortor, dignissim eget efficitur vel, auctor non felis. Fusce quis viverra mi. Aenean quis massa pretium, ullamcorper nisi eget, hendrerit odio.
+Wir besticken Textilien nach Ihren Wünschen – zum Beispiel mit Ihrem Firmenlogo. Auf unserer Leistungsseite erfahren Sie mehr über die individuelle Bestickung.
+
+Sie haben eine konkrete Vorstellung? [Senden Sie uns Ihre Anfrage per E-Mail](mailto:info@verstickt-zugenaeht.de)
+

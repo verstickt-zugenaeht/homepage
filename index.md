@@ -1,13 +1,20 @@
 ---
-title: Jekyll Serif Theme
+title: Verstickt & Zugenäht
 layout: home
-description: Jekyll Serif contains content types for a typical business website. The theme is fully responsive, blazing fast and artfully illustrated.
+description: Individuelle Bestickung nach Ihren Wünschen – zum Beispiel mit Firmenlogos.
 intro_image: "images/illustrations/pointing.svg"
 intro_image_absolute: true
 intro_image_hide_on_mobile: true
-show_call_box: true
+show_call_box: false
 ---
 
-# Serif - A Jekyll Business Theme.
+# Verstickt & Zugenäht
 
-Serif contains content types for a typical business website. The theme is fully responsive, blazing fast and artfully illustrated.
+## Ihr Logo. Bestickt mit Liebe zum Detail.
+
+Wir besticken Textilien individuell nach Ihren Wünschen – zum Beispiel mit Ihrem Firmenlogo. So werden Kleidungsstücke und andere Textilien zu einem persönlichen und unverwechselbaren Auftritt.
+
+Sie möchten Ihr Logo besticken lassen? Senden Sie uns Ihre Anfrage per E-Mail – wir besprechen gern mit Ihnen die Möglichkeiten.
+
+[E-Mail-Anfrage senden](mailto:info@verstickt-zugenaeht.de)
+

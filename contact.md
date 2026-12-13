@@ -1,16 +1,14 @@
 ---
-title: Contact
+title: Kontakt
 layout: contact
-description: Contact
+description: Kontaktieren Sie uns für eine Anfrage zur individuellen Bestickung.
 ---
 
-Lorem markdownum aequalis strigis. Saetigeri iubeas, vultu huic alvum nondum de obside ut laniavit arbor palmis, cum quin. Rupes vetat videndo, armigerae crimen habet Priamum nec.
+## Ihre Anfrage zur Bestickung
 
-| Day       | Opening Hours   |
-| --------- | --------------- |
-| Tuesday   | 8:30am - 5:00pm |
-| Wednesday | 8:30am - 5:00pm |
-| Thursday  | 8:30am - 5:00pm |
-| Friday    | 8:30am - 5:00pm |
-| Saturday  | 10:am - 4:00pm  |
-| Saturday  | Closed          |
+Sie möchten Ihr Firmenlogo besticken lassen oder haben Fragen zu einer individuellen Bestickung? Schreiben Sie uns eine E-Mail. Teilen Sie uns dabei gern mit, welches Textil Sie besticken lassen möchten und wie viele Stück Sie benötigen.
+
+Wenn Sie bereits eine Logodatei haben, können Sie diese Ihrer Anfrage beifügen.
+
+[E-Mail an uns senden](mailto:info@verstickt-zugenaeht.de)
+

@@ -1,7 +1,7 @@
 [
   {
-    "title": "Free Consultation",
-    "description": "New clients receive an obligation free consultation.",
+    "title": "Persönliche Geschenkideen",
+    "description": "Niedliche Motive machen bestickte Textilien zu individuellen Geschenken für besondere Menschen.",
     "image": {
       "url": "images/features/noun_branding_1885335.svg",
       "width": 80,
@@ -9,8 +9,8 @@
     }
   },
   {
-    "title": "Certified Accountants",
-    "description": "All members of our team are certified accountants.",
+    "title": "Firmenlogos",
+    "description": "Wir besticken Textilien zum Beispiel mit Ihrem Firmenlogo.",
     "image": {
       "url": "images/features/noun_The Process_1885341.svg",
       "width": 80,
@@ -18,8 +18,8 @@
     }
   },
   {
-    "title": "Tax Compliance",
-    "description": "We stay up to date on the latest changes to the tax code.",
+    "title": "Individuell bestickt",
+    "description": "Wir besticken Textilien nach Ihren Wünschen. Senden Sie uns Ihre Anfrage per E-Mail.",
     "image": {
       "url": "images/features/noun_3d modeling_1885342.svg",
       "width": 80,
@@ -27,3 +27,4 @@
     }
   }
 ]
+

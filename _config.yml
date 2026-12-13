@@ -1,14 +1,18 @@
-baseurl: '/'
+baseurl: ""
 permalink: pretty
-title: 'Jekyll Serif'
+title: "Verstickt & Zugenäht"
+description: "Individuelle Stickereien und Näharbeiten"
+lang: de
+
 
 logo:
-  mobile: "images/logo/logo-mobile.svg"
+  mobile: "images/logo/verstickt.svg"
   mobile_height: "32px"
-  mobile_width: "32px"
-  desktop: "images/logo/logo.svg"
-  desktop_height: "32px"
-  desktop_width: "120px"
+  mobile_width: "30px"
+  desktop: "images/logo/verstickt-desktop.svg"
+  desktop_height: "50px"
+  desktop_width: "180px"
+
 
 home: 
   limit_services: 6
