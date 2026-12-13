@@ -8,6 +8,9 @@ main:
   - name: "Kontakt"
     url: "/contact/"
     weight: 5
+  - name: "Gewährleistung"
+    url: "/gewaehrleistung/"
+    weight: 6
 
 footer:
   - name: "Startseite"
