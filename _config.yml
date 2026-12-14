@@ -21,6 +21,7 @@ collections:
   services:
     output: true
     sort_by: weight
+    permalink: /leistungen/:title/
   team:
     output: true
 
