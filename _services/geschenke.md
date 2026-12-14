@@ -6,9 +6,9 @@ image: /images/leistungen/T-Shirt.png
 
 ## Unikate von Herzen und ganz persönlich.
 
-Ob zur Geburt, zur Hochzeit, zum Geburtstag oder einfach als kleine Aufmerksamkeit zwischendurch:
-Ich veredle ausgewählte Kleidungsstücke mit Namen, Daten, Initialen oder einem individuellen Wunschmotiv.
-So entsteht ein bleibendes Einzelstück mit echter persönlicher Note.
+Ob zur Geburt, zur Hochzeit, zum Geburtstag, für den Junggesellenabschied, eine gemeinsame Urlaubsreise oder einfach als kleine Aufmerksamkeit zwischendurch: 
+Ich veredle ausgewählte Kleidungsstücke mit Namen, Daten, Initialen oder einem individuellen Wunschmotiv. 
+So entstehen bleibende Einzelstücke und einheitliche Gruppen-Outfits mit echter persönlicher Note.
 
 Bei den Textilien gibt es zwei Möglichkeiten:
 
