@@ -1,15 +1,14 @@
 ---
 title: Leistungen
 layout: services
-description: Individuelle Bestickung von Textilien, zum Beispiel mit Firmenlogos.
+description: "Textilien individuell veredeln & besticken lassen: Ob Firmenlogo, Verein oder persönliches Geschenk – auch kleine Stückzahlen und Unikate möglich."
 intro_image: "images/leistungen/Klamotten.png"
 intro_image_absolute: false
 intro_image_hide_on_mobile: true
 ---
 
-# Individuelle Bestickung
+# Individuelle Textilveredelung
 
-Wir besticken Textilien nach Ihren Wünschen – zum Beispiel mit Ihrem Firmenlogo. Auf unserer Leistungsseite erfahren Sie mehr über die individuelle Bestickung.
+Ob kleines Team, Verein oder persönliches Einzelstück: Wir veredeln Textilien individuell nach Ihren Vorstellungen – ideal für feine Logos, Schriftzüge und Motive bis 10 × 10 cm. Im Gegensatz zu großen Anbietern setzen wir auch kleine Auflagen flexibel und mit viel Liebe zum Detail um.
 
-Sie haben eine konkrete Vorstellung? [Senden Sie uns Ihre Anfrage per E-Mail](mailto:info@verstickt-zugenaeht.de)
-
+Haben Sie schon ein Motiv im Kopf? Schreiben Sie uns gerne [unverbindlich eine E-Mail](mailto:info@verstickt-zugenaeht.de).
