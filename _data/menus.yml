@@ -1,4 +1,7 @@
 main:
+  - name: "Startseite"
+    url: "/"
+    weight: 1
   - name: "Leistungen"
     url: "/leistungen/"
     weight: 2
@@ -10,9 +13,6 @@ main:
     weight: 6
 
 footer:
-  - name: "Startseite"
-    url: "/"
-    weight: 1
   - name: "Kontakt"
     url: "/kontakt/"
     weight: 2

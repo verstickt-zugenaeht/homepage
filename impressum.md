@@ -6,8 +6,8 @@ permalink: /impressum/
 
 ## Angaben gemäß § 5 DDG
 
-Oliver Schlüter  
 Verstickt & Zugenäht  
+Oliver Schlüter  
 Bermbecker Weg 8  
 32120 Hiddenhausen
 
