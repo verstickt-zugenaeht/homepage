@@ -22,9 +22,6 @@ footer:
   - name: "Impressum"
     url: "/impressum/"
     weight: 3
-  - name: "Datenschutz"
+  - name: "Datenschutzerklärung"
     url: "/datenschutz/"
     weight: 4
-  - name: "Widerrufsbelehrung"
-    url: "/widerruf/"
-    weight: 5
