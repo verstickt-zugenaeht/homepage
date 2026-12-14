@@ -2,7 +2,7 @@
 title: Verstickt & Zugenäht
 layout: home
 description: Individuelle Bestickung nach Ihren Wünschen – zum Beispiel mit Firmenlogos.
-intro_image: "images/logo/verstickt.svg"
+intro_image: "/images/logo/verstickt.svg"
 intro_image_absolute: false
 intro_image_hide_on_mobile: true
 show_call_box: false
