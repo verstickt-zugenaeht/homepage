@@ -2,9 +2,6 @@ main:
   - name: "Leistungen"
     url: "/leistungen/"
     weight: 2
-  - name: "Über uns"
-    url: "/ueber-uns/"
-    weight: 4
   - name: "Kontakt"
     url: "/kontakt/"
     weight: 5
