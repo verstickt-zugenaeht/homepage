@@ -7,14 +7,17 @@ image: /images/leistungen/T-Shirt.png
 ## Einheitlicher Auftritt für Ihr gesamtes Team.
 
 
+Ich veredle Arbeitskleidung mit Ihrem Firmenlogo oder einem Motiv Ihrer Wahl.
+So erhält Ihre Berufsbekleidung eine persönliche Note und sorgt für ein geschlossenes, professionelles Erscheinungsbild im Arbeitsalltag.
+
+Bei den Textilien haben Sie die freie Wahl:
+*  **Eigene Textilien:** Sie senden mir Ihre vorhandene Arbeitskleidung einfach zur Veredelung zu. Das bietet sich besonders bei Artikeln wie Hemden an, die oft individuell nach Passform eingekauft werden müssen.
+*  **Bereitgestellte Textilien:** Ich stelle passende Artikel für Sie zusammen, von preisbewussten Basics wie Fruit of the Loom bis zu besonders strapazierfähiger Berufsbekleidung ohne Kompromisse von Engelbert Strauss.
+
+Umgesetzt werden feine Logos und Schriftzüge bis zu einer maximalen Fläche von 10 × 10 cm mit langlebigen Madeira-Garnen.
+
+Schreiben Sie mir, welche Textilien und Stückzahlen Sie benötigen. Falls Sie schon eine Logodatei haben, hängen Sie diese gern direkt an. Ich bespreche die Möglichkeiten mit Ihnen und erstelle ein individuelles Angebot.
 
 
-<!--more-->
+[Anfrage per E-Mail senden](mailto:info@verstickt-zugenaeht.de?subject=Anfrage%20Arbeitskleidung){: .button .button-primary}
 
-Ich besticke Arbeitskleidung mit Ihrem Firmenlogo oder einem Motiv Ihrer Wahl. So erhält Ihre Kleidung eine persönliche Note und sorgt für einen einheitlichen Auftritt Ihres Teams.
-
-Sie können mir Ihre eigenen Textilien zum Besticken zusenden. Alternativ stelle ich passende Textilien nach Ihren Anforderungen bereit. Die maximale Stickfläche beträgt 10 × 10 cm.
-
-Schreiben Sie mir, welche Textilien Sie benötigen und wie viele Stück Sie bestellen möchten. Wenn Sie bereits eine Logodatei oder ein Motiv haben, können Sie es gern Ihrer Anfrage beifügen. Ich bespreche mit Ihnen, was möglich ist, und erstelle ein individuelles Angebot.
-
-[Anfrage per E-Mail senden](mailto:info@verstickt-zugenaeht.de)
