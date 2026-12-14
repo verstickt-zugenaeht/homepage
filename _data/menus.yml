@@ -1,12 +1,12 @@
 main:
   - name: "Leistungen"
-    url: "/services/"
+    url: "/leistungen/"
     weight: 2
   - name: "Über uns"
-    url: "/about/"
+    url: "/ueber-uns/"
     weight: 4
   - name: "Kontakt"
-    url: "/contact/"
+    url: "/kontakt/"
     weight: 5
   - name: "Gewährleistung"
     url: "/gewaehrleistung/"
@@ -17,7 +17,7 @@ footer:
     url: "/"
     weight: 1
   - name: "Kontakt"
-    url: "/contact/"
+    url: "/kontakt/"
     weight: 2
   - name: "Impressum"
     url: "/impressum/"
