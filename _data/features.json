@@ -1,27 +1,27 @@
 [
   {
-    "title": "Persönliche Geschenkideen",
-    "description": "Niedliche Motive machen bestickte Textilien zu individuellen Geschenken für besondere Menschen.",
+    "title": "Textil & Motiv",
+    "description": "Wunschartikel auswählen und eigenes Logo, Grafik oder Schriftzug einfach mitsenden.",
     "image": {
-      "url": "images/features/noun_branding_1885335.svg",
+      "url": "images/features/step-1.svg",
       "width": 80,
       "height": 80
     }
   },
   {
-    "title": "Firmenlogos",
-    "description": "Wir besticken Textilien zum Beispiel mit Ihrem Firmenlogo.",
+    "title": "Beratung & Angebot",
+    "description": "Individuelle Prüfung der Vorlage, passende Textil-Empfehlung und ein transparentes Angebot.",
     "image": {
-      "url": "images/features/noun_The Process_1885341.svg",
+      "url": "images/features/step-2.svg",
       "width": 80,
       "height": 80
     }
   },
   {
-    "title": "Individuell bestickt",
-    "description": "Wir besticken Textilien nach Ihren Wünschen. Senden Sie uns Ihre Anfrage per E-Mail.",
+    "title": "Veredelung & Lieferung",
+    "description": "Sorgfältige Umsetzung nach Bestellung und vereinbarter Versand oder Abholung der fertigen Unikate.",
     "image": {
-      "url": "images/features/noun_3d modeling_1885342.svg",
+      "url": "images/features/step-3.svg",
       "width": 80,
       "height": 80
     }

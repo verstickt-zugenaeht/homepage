@@ -2,8 +2,8 @@
 title: Leistungen
 layout: services
 description: Individuelle Bestickung von Textilien, zum Beispiel mit Firmenlogos.
-intro_image: "images/illustrations/reading.svg"
-intro_image_absolute: true
+intro_image: "images/leistungen/Klamotten.png"
+intro_image_absolute: false
 intro_image_hide_on_mobile: true
 ---
 

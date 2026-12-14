@@ -10,11 +10,9 @@ show_call_box: false
 
 # Verstickt & Zugenäht
 
-## Ihr Logo. Bestickt mit Liebe zum Detail.
+## Individuell bestickt. Mit Liebe zum Detail.
 
-Wir besticken Textilien individuell nach Ihren Wünschen – zum Beispiel mit Ihrem Firmenlogo. So werden Kleidungsstücke und andere Textilien zu einem persönlichen und unverwechselbaren Auftritt.
+Ich besticke Textilien mit Motiven Ihrer Wahl und fertige maßgeschneiderte Textilien nach Ihren Vorstellungen. Ob Firmenlogo, persönliches Motiv oder individuelle Anfertigung – gemeinsam finden wir die passende Umsetzung.
 
-Sie möchten Ihr Logo besticken lassen? Senden Sie uns Ihre Anfrage per E-Mail – wir besprechen gern mit Ihnen die Möglichkeiten.
-
-[E-Mail-Anfrage senden](mailto:info@verstickt-zugenaeht.de)
-
+Sie haben eine Idee für eine Bestickung oder Maßanfertigung?
+Schreiben Sie mir gerne eine [E-Mail](mailto:info@verstickt-zugenaeht.de). Ich berate Sie gern zu den Möglichkeiten.
