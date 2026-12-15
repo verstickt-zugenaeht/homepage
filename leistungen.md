@@ -14,4 +14,4 @@ Ich veredle Textilien individuell nach Ihren Vorstellungen, ideal für feine Log
 Dabei verwende ich ausschließlich hochwertige Madeira-Garne für brillante Farben und langlebige Ergebnisse.
 Im Gegensatz zu großen Anbietern setze ich auch kleine Auflagen flexibel und mit viel Liebe zum Detail um.
 
-Haben Sie schon ein Motiv im Kopf? Schreiben Sie uns gerne [unverbindlich eine E-Mail](mailto:info@verstickt-zugenaeht.de?subject=Anfrage%20Textilveredelung).
+Haben Sie schon ein Motiv im Kopf? Schreiben Sie mir gerne [unverbindlich eine E-Mail](mailto:info@verstickt-zugenaeht.de?subject=Anfrage%20Textilveredelung).

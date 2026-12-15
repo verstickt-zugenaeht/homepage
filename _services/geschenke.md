@@ -18,7 +18,8 @@ Bei den Textilien gibt es zwei Möglichkeiten:
 Umgesetzt werden feine Schriftzüge und Motive bis zu einer maximalen Fläche von 10 × 10 cm mit langlebigen Madeira-Garnen.
 Auch Einzelstücke und Kleinstmengen fertige ich mit viel Liebe zum Detail.
 
-Für eine unverbindliche Anfrage reicht eine kurze E-Mail mit dem Wunschartikel, dem gewünschten Text oder Motiv sowie dem ungefähren Wunschtermin.
+Für eine unverbindliche Anfrage reicht eine kurze E-Mail mit dem Wunschartikel, dem gewünschten Text oder Motiv sowie dem ungefähren Wunschtermin. 
+Falls Sie bereits ein Logo oder eine fertige Datei haben, schicken Sie diese gerne direkt mit. 
 Ich melde mich zeitnah mit den passenden Möglichkeiten und einem individuellen Angebot zurück.
 
 [Anfrage per E-Mail senden](mailto:info@verstickt-zugenaeht.de?subject=Anfrage%20Geschenke){: .button .button-primary}

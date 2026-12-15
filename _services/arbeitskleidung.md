@@ -15,6 +15,7 @@ Bei den Textilien haben Sie die freie Wahl:
 *  **Bereitgestellte Textilien:** Ich stelle passende Artikel für Sie zusammen, von preisbewussten Basics wie Fruit of the Loom bis zu besonders strapazierfähiger Berufsbekleidung ohne Kompromisse von Engelbert Strauss.
 
 Umgesetzt werden feine Logos und Schriftzüge bis zu einer maximalen Fläche von 10 × 10 cm mit langlebigen Madeira-Garnen.
+Im Gegensatz zu großen Anbietern realisiere ich auch kleine Stückzahlen flexibel und mit viel Liebe zum Detail.
 
 Schreiben Sie mir, welche Textilien und Stückzahlen Sie benötigen. Falls Sie schon eine Logodatei haben, hängen Sie diese gern direkt an. Ich bespreche die Möglichkeiten mit Ihnen und erstelle ein individuelles Angebot.
 

@@ -17,5 +17,5 @@ Ob Firmenlogo, persönliches Motiv oder individuelle Geschenkidee:
 Gemeinsam mit Ihnen finde ich die passende Umsetzung.
 
 Sie haben eine Idee für eine individuelle Textilveredelung oder Ihr eigenes Wunschmotiv?
-Schreiben Sie mir gerne eine [E-Mail](mailto:info@verstickt-zugenaeht.de?subject=Anfrage%20Textilveredelung). 
+Schreiben Sie mir gerne [unverbindlich eine E-Mail](mailto:info@verstickt-zugenaeht.de?subject=Anfrage%20Textilveredelung). 
 Ich berate Sie persönlich zu den Möglichkeiten.
