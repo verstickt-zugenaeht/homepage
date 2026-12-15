@@ -4,10 +4,12 @@
   padding-bottom: 15px;
   .footer-inner {
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
     flex-direction: column;
     align-items: flex-start;
-    @include media-breakpoint-up(sm) {
+    gap: 10px 24px;
+    @include media-breakpoint-up(md) {
       justify-content: space-between;
       flex-direction: row;
       align-items: center;
@@ -19,7 +21,7 @@
     font-family: $font-family-heading;
     font-weight: bold;
     margin-bottom: 10px;
-    @include media-breakpoint-up(sm) {
+    @include media-breakpoint-up(md) {
       margin: 0;
     }
   }
@@ -40,7 +42,7 @@
         }
       }
     }
-    @include media-breakpoint-up(sm) {
+    @include media-breakpoint-up(md) {
       height: inherit;
       display: flex;
       list-style: none;
@@ -63,3 +65,4 @@
     }
   }
 }
+
