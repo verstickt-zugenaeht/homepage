@@ -22,12 +22,16 @@ bodyClass: "page-services"
   <div class="row">
     {% for service in site.services %}
     <div class="col-12 col-md-4 mb-3">
-      <div class="service service-summary">
+      <div class="service service-summary position-relative h-100">
         <div class="service-content">
           <h2 class="service-title">
-            <a href="{{ service.url | relative_url }}">{{ service.title }}</a>
+            {{ service.title }}
           </h2>
           <p>{{ service.excerpt | markdownify | strip_html | truncate: 100 }}</p>
+          <!-- Individueller Linktext mit Fallback -->
+          <a href="{{ service.url | relative_url }}" class="service-link font-weight-bold stretched-link">
+            {{ service.link_text | default: "Mehr erfahren" }} &rarr;
+          </a>
         </div>
       </div>
     </div>

@@ -1,6 +1,7 @@
 ---
 title: "Werbemittel"
 weight: 2
+link_text: "Infos zu Werbemitteln"
 ---
 
 ## Starke Markenbegleiter im täglichen Einsatz.

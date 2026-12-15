@@ -2,6 +2,7 @@
 title: "Geschenke"
 weight: 3
 image: /images/leistungen/T-Shirt.png
+link_text: "Alles über Einzelstücke"
 ---
 
 ## Unikate von Herzen und ganz persönlich.

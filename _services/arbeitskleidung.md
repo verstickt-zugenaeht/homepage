@@ -2,6 +2,7 @@
 title: "Arbeitskleidung"
 weight: 1
 image: /images/leistungen/T-Shirt.png
+link_text: "Mehr zur Arbeitskleidung"
 ---
 
 ## Einheitlicher Auftritt für Ihr gesamtes Team.
