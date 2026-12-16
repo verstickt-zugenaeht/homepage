@@ -5,7 +5,7 @@ image: /images/leistungen/T-Shirt.png
 link_text: "Mehr zur Arbeitskleidung"
 ---
 
-## Einheitlicher Auftritt für Ihr gesamtes Team.
+## Professionelle Kleidung für Ihr gesamtes Team.
 
 
 Ich veredle Arbeitskleidung mit Ihrem Firmenlogo oder einem Motiv Ihrer Wahl.
