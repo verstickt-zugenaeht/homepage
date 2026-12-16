@@ -10,11 +10,11 @@ show_call_box: false
 
 # Textilien mit Charakter
 
-## Individuell bestickt. Mit Liebe zum Detail.
+## Individuell bestickt. Schon ab 1 Stück.
 
 Ich veredle Textilien mit Motiven Ihrer Wahl und fertige maßgeschneiderte Stücke nach Ihren Vorstellungen.
-Ob Firmenlogo, persönliches Motiv oder individuelle Geschenkidee:
-Gemeinsam mit Ihnen finde ich die passende Umsetzung.
+Im Gegensatz zu großen Stickereien setze ich auch Einzelstücke und Kleinstmengen flexibel und mit viel Liebe zum Detail um.
+Ob Firmenlogo, Vereinswappen oder persönliche Geschenkidee: Gemeinsam mit Ihnen finde ich die passende Umsetzung.
 
 Sie haben eine Idee für eine individuelle Textilveredelung oder Ihr eigenes Wunschmotiv?
 Schreiben Sie mir gerne [unverbindlich eine E-Mail](mailto:info@verstickt-zugenaeht.de?subject=Anfrage%20Textilveredelung). 
