@@ -1,6 +1,6 @@
 ---
 title: "Werbemittel"
-weight: 2
+weight: 4
 link_text: "Infos zu Werbemitteln"
 ---
 
