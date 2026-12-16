@@ -5,6 +5,9 @@ main:
   - name: "Leistungen"
     url: "/leistungen/"
     weight: 2
+  - name: "Galerie"
+    url: "/galerie/"
+    weight: 3
   - name: "Kontakt"
     url: "/kontakt/"
     weight: 5

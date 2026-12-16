@@ -1,0 +1,31 @@
+[
+  {
+    "title": "Poloshirt mit Brustlogo",
+    "category": "Arbeitskleidung",
+    "textile": "100% Baumwoll-Piqué",
+    "image": "/images/stickereien/arbeitskleidung.jpg",
+    "description": "Feines Firmenmotiv auf der linken Brustseite (ca. 7 × 5 cm), umgesetzt mit strapazierfähigen Madeira-Garnen für den täglichen Einsatz."
+  },
+  {
+    "title": "Trikot mit Vereinswappen",
+    "category": "Vereinskleidung",
+    "textile": "Funktionspolyester",
+    "image": "/images/stickereien/vereinskleidung.jpg",
+    "description": "Mehrteiliges Vereinswappen auf der Brust (ca. 8 × 8 cm), waschbeständig und langlebig gestickt."
+  },
+  {
+    "title": "Baumwolltasche mit Schriftzug",
+    "category": "Werbemittel",
+    "textile": "Kräftige Baumwolle",
+    "image": "/images/stickereien/werbemittel.jpg",
+    "description": "Hochwertiger Marken-Schriftzug auf einer wiederverwendbaren Tragetasche als langlebiger Begleiter für Kunden und Messen."
+  },
+  {
+    "title": "Gästehandtuch mit Monogramm",
+    "category": "Geschenke",
+    "textile": "100% Baumwoll-Frottier",
+    "image": "/images/stickereien/geschenke.jpg",
+    "description": "Persönliches Einzelstück mit gesticktem Monogramm und floralem Detail, gefertigt als Geschenkidee zu besonderen Anlässen."
+  }
+]
+

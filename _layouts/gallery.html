@@ -1,0 +1,122 @@
+---
+layout: default
+bodyClass: "page-gallery"
+---
+
+<div class="container pb-6 pt-4 pt-md-6 pb-md-6">
+  <div class="row justify-content-start">
+    <div class="col-12 col-md-12 col-lg-9 mb-3">
+      <h1 class="title mb-0">{{ page.title }}</h1>
+      {% if content != "" %}
+      <div class="content mt-3">{{ content }}</div>
+      {% endif %}
+    </div>
+  </div>
+
+
+  <div class="row">
+    {% for item in site.data.gallery %}
+    <div class="col-12 col-md-6 col-lg-4 mb-4">
+      <div class="card gallery-card h-100 position-relative">
+        <a href="{{ item.image | relative_url }}" 
+           class="gallery-trigger stretched-link" 
+           data-title="{{ item.title }}"
+           data-textile="{{ item.textile }}"
+           data-desc="{{ item.description }}">
+          <img src="{{ item.image | relative_url }}" 
+               class="card-img-top" 
+               alt="{{ item.title }}" 
+               loading="lazy">
+        </a>
+        <div class="card-body p-3">
+          {% if item.category %}
+          <p class="small font-weight-bold text-uppercase mb-1 gallery-category">{{ item.category }}</p>
+          {% endif %}
+          <h2 class="h4 mb-1 gallery-title">{{ item.title }}</h2>
+          {% if item.textile %}
+          <p class="small text-muted mb-2">Textil: {{ item.textile }}</p>
+          {% endif %}
+          {% if item.description %}
+          <p class="card-text small mb-0 gallery-desc">{{ item.description }}</p>
+          {% endif %}
+        </div>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+
+<dialog id="gallery-modal">
+  <div class="modal-inner">
+    <button id="gallery-close" class="modal-close" aria-label="Schließen">&times;</button>
+
+    <div class="modal-image-wrap">
+      <button id="gallery-prev" class="modal-nav prev" aria-label="Vorheriges Bild">&#10094;</button>
+      <img id="gallery-modal-img" src="" alt="">
+      <button id="gallery-next" class="modal-nav next" aria-label="Nächstes Bild">&#10095;</button>
+    </div>
+
+    <div class="modal-caption">
+      <div class="modal-header-row">
+        <h3 id="gallery-modal-title" class="h5 mb-1"></h3>
+        <span id="gallery-modal-counter" class="small text-muted modal-counter"></span>
+      </div>
+      <p id="gallery-modal-textile" class="small text-muted mb-1"></p>
+      <p id="gallery-modal-desc" class="small mb-0 modal-desc"></p>
+    </div>
+  </div>
+</dialog>
+
+<script>
+  const modal = document.getElementById('gallery-modal');
+  const modalImg = document.getElementById('gallery-modal-img');
+  const modalTitle = document.getElementById('gallery-modal-title');
+  const modalTextile = document.getElementById('gallery-modal-textile');
+  const modalDesc = document.getElementById('gallery-modal-desc');
+  const modalCounter = document.getElementById('gallery-modal-counter');
+  const triggers = Array.from(document.querySelectorAll('.gallery-trigger'));
+  let currentIndex = 0;
+
+  function showImage(index) {
+    if (index < 0) index = triggers.length - 1;
+    if (index >= triggers.length) index = 0;
+    currentIndex = index;
+
+    const link = triggers[currentIndex];
+    modalImg.src = link.href;
+    modalImg.alt = link.dataset.title || '';
+    modalTitle.textContent = link.dataset.title || '';
+    modalTextile.textContent = link.dataset.textile ? 'Textil: ' + link.dataset.textile : '';
+    modalDesc.textContent = link.dataset.desc || '';
+    modalCounter.textContent = (currentIndex + 1) + ' / ' + triggers.length;
+  }
+
+  triggers.forEach((link, idx) => {
+    link.addEventListener('click', (e) => {
+      e.preventDefault();
+      showImage(idx);
+      modal.showModal();
+    });
+  });
+
+  document.getElementById('gallery-prev').addEventListener('click', () => showImage(currentIndex - 1));
+  document.getElementById('gallery-next').addEventListener('click', () => showImage(currentIndex + 1));
+  document.getElementById('gallery-close').addEventListener('click', () => modal.close());
+
+  modal.addEventListener('click', (e) => {
+    if (e.target === modal) modal.close();
+  });
+
+  modal.addEventListener('close', () => {
+    if (document.activeElement) {
+      document.activeElement.blur();
+    }
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (!modal.open) return;
+    if (e.key === 'ArrowLeft') showImage(currentIndex - 1);
+    if (e.key === 'ArrowRight') showImage(currentIndex + 1);
+  });
+</script>
+
