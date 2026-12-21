@@ -16,23 +16,6 @@ $link-decoration: none;
 $link-hover-color: lighten($primary, 10%);
 $link-hover-decoration: underline;
 
-// Oleo Script font 
-@font-face {
-  font-family: 'Oleo Script';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url('../fonts/OleoScript-Regular.ttf') format('truetype');
-}
-
-@font-face {
-  font-family: 'Oleo Script';
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-  src: url('../fonts/OleoScript-Bold.ttf') format('truetype');
-}
-
 // Fonts
 $font-family-base: Helvetica, Arial, sans-serif, -apple-system;
 $font-family-heading: "Playfair Display", serif, -apple-system;
